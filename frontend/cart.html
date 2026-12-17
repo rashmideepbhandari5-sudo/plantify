@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your basket — Plantify</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{moss:{50:'#f3f6f1',100:'#e3eadd',200:'#c6d5bb',300:'#a0b891',400:'#7a9a69',500:'#5b7d4c',600:'#45633a',700:'#374f30',800:'#2e4029',900:'#1f2c1c'},cream:'#f6f3ea',sand:'#ebe5d6',clay:'#c9643b',ink:'#1d211c'},fontFamily:{display:['Fraunces','Georgia','serif'],sans:['"DM Sans"','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:"DM Sans",system-ui,sans-serif}</style>
+</head>
+<body class="bg-cream text-ink antialiased">
+
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-sand">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-display text-2xl"><svg class="w-6 h-6 text-moss-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7 7 5 11 6 16c1 4 5 6 6 6s5-2 6-6c1-5-1-9-6-14Zm0 18c-1 0-3-1-4-4 1 0 3 1 4 3 1-2 3-3 4-3-1 3-3 4-4 4Z"/></svg>Plantify</a>
+    <div class="hidden md:flex items-center gap-8 text-sm text-ink/70"><a href="index.html" class="hover:text-ink">Home</a><a href="shop.html" class="hover:text-ink">Shop</a><a href="about.html" class="hover:text-ink">About</a><a href="chat.html" class="hover:text-ink">Plant doctor</a><a href="contact.html" class="hover:text-ink">Contact</a><a href="admin/dashboard.html" class="hover:text-ink">Admin</a></div>
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hidden sm:inline text-sm text-ink/70 hover:text-ink">Log in</a>
+      <a href="cart.html" class="relative p-1" aria-label="Basket"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M3 9h18l-1.5 11h-15L3 9Zm5 0a4 4 0 0 1 8 0"/></svg><span class="absolute -top-1 -right-1 bg-clay text-white text-[10px] min-w-[18px] min-h-[18px] rounded-full grid place-items-center">3</span></a>
+      <input type="checkbox" id="menu" class="peer hidden"><label for="menu" class="md:hidden p-1 cursor-pointer"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+      <div class="hidden peer-checked:flex md:!hidden absolute top-16 left-0 right-0 bg-cream border-b border-sand flex-col px-6 py-4 gap-4 text-sm"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="chat.html">Plant doctor</a><a href="contact.html">Contact</a><a href="admin/dashboard.html">Admin</a><a href="login.html">Log in</a></div>
+    </div>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
+  <h1 class="font-display text-4xl sm:text-5xl mb-2">Your basket</h1>
+  <div class="mb-10"></div>
+
+  <div class="grid lg:grid-cols-12 gap-10">
+    <!-- items -->
+    <section class="lg:col-span-7">
+
+      <ul class="bg-white border border-sand rounded-2xl px-5 divide-y divide-sand">
+        <li class="flex gap-4 py-5">
+          <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=300&q=70" alt="Monstera" class="w-24 h-28 object-cover rounded-xl bg-sand">
+          <div class="flex-1 min-w-0">
+            <div class="flex justify-between gap-3">
+              <div><h3 class="font-display text-lg leading-tight">Monstera Deliciosa</h3><p class="text-xs italic text-ink/50">Monstera deliciosa</p><p class="text-xs text-ink/60 mt-1">Size L · nursery pot</p></div>
+              <p class="font-medium">$48</p>
+            </div>
+            <div class="flex items-center justify-between mt-4">
+              <div class="inline-flex items-center border border-ink/15 rounded-full"><button class="w-9 h-9 hover:bg-sand rounded-l-full" aria-label="Decrease">−</button><span class="w-8 text-center text-sm">1</span><button class="w-9 h-9 hover:bg-sand rounded-r-full" aria-label="Increase">+</button></div>
+              <button class="text-xs text-ink/50 hover:text-clay underline underline-offset-4">Remove</button>
+            </div>
+          </div>
+        </li>
+        <li class="flex gap-4 py-5">
+          <img src="https://images.unsplash.com/photo-1602923668104-8f9e03e77e62?auto=format&fit=crop&w=300&q=70" alt="Calathea" class="w-24 h-28 object-cover rounded-xl bg-sand">
+          <div class="flex-1 min-w-0">
+            <div class="flex justify-between gap-3">
+              <div><h3 class="font-display text-lg leading-tight">Calathea Orbifolia</h3><p class="text-xs italic text-ink/50">Goeppertia orbifolia</p><p class="text-xs text-ink/60 mt-1">Size M · nursery pot</p></div>
+              <p class="font-medium">$38</p>
+            </div>
+            <div class="flex items-center justify-between mt-4">
+              <div class="inline-flex items-center border border-ink/15 rounded-full"><button class="w-9 h-9 hover:bg-sand rounded-l-full" aria-label="Decrease">−</button><span class="w-8 text-center text-sm">1</span><button class="w-9 h-9 hover:bg-sand rounded-r-full" aria-label="Increase">+</button></div>
+              <button class="text-xs text-ink/50 hover:text-clay underline underline-offset-4">Remove</button>
+            </div>
+          </div>
+        </li>
+        <li class="flex gap-4 py-5">
+          <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=300&q=70" alt="Rubber Plant" class="w-24 h-28 object-cover rounded-xl bg-sand">
+          <div class="flex-1 min-w-0">
+            <div class="flex justify-between gap-3">
+              <div><h3 class="font-display text-lg leading-tight">Rubber Plant</h3><p class="text-xs italic text-ink/50">Ficus elastica 'Burgundy'</p><p class="text-xs text-ink/60 mt-1">Size L · nursery pot</p><span class="inline-block mt-2 text-[11px] bg-clay text-white px-2 py-0.5 rounded-full">20% off</span></div>
+              <p class="font-medium text-right">$35<span class="block text-xs font-normal text-ink/40 line-through">$44</span></p>
+            </div>
+            <div class="flex items-center justify-between mt-4">
+              <div class="inline-flex items-center border border-ink/15 rounded-full"><button class="w-9 h-9 hover:bg-sand rounded-l-full" aria-label="Decrease">−</button><span class="w-8 text-center text-sm">1</span><button class="w-9 h-9 hover:bg-sand rounded-r-full" aria-label="Increase">+</button></div>
+              <button class="text-xs text-ink/50 hover:text-clay underline underline-offset-4">Remove</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <a href="shop.html" class="inline-flex items-center gap-2 mt-6 text-sm text-ink/70 hover:text-ink"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>Keep browsing</a>
+
+    </section>
+
+    <!-- summary -->
+    <aside class="lg:col-span-5">
+      <div class="lg:sticky lg:top-24 bg-white border border-sand rounded-2xl p-6">
+        <h2 class="font-display text-2xl mb-5">Summary</h2>
+        <dl class="space-y-3 text-sm">
+          <div class="flex justify-between"><dt class="text-ink/60">Subtotal</dt><dd>$130</dd></div>
+          <div class="flex justify-between"><dt class="text-ink/60">Discount</dt><dd class="text-clay">− $9</dd></div>
+          <div class="flex justify-between"><dt class="text-ink/60">Shipping</dt><dd class="text-moss-700">Free</dd></div>
+          <div class="flex justify-between border-t border-sand pt-3 text-base font-medium"><dt>Total</dt><dd>$121</dd></div>
+          <p class="text-xs text-moss-700 text-right">You saved $9 on this order</p>
+        </dl>
+        <a href="login.html" class="mt-5 block text-center bg-ink text-cream py-3.5 rounded-full text-sm font-medium hover:bg-moss-800 transition">Check out</a>
+        <p class="text-[11px] text-ink/50 text-center mt-3">Ships Mon–Wed · 30-day happy plant guarantee</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="border-t border-sand bg-sand/40 mt-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row justify-between gap-2 text-xs text-ink/50"><p>© 2026 Plantify Greenhouse LLC</p><p><a href="about.html" class="hover:text-ink">About</a> · <a href="contact.html" class="hover:text-ink">Contact</a> · <a href="#" class="hover:text-ink">Privacy</a></p></div>
+</footer>
+</body>
+</html>
