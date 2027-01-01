@@ -1,0 +1,5 @@
+fastapi[standard]
+pydantic-settings
+uvicorn
+strands-agents[openai]
+faiss-cpu
